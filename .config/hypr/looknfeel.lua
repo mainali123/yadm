@@ -47,3 +47,8 @@ hl.config({
 
 -- Ensure browser windows are fully opaque to prevent flickering during video calls
 o.window("helium", { opacity = "1.0 1.0" })
+
+-- Opt another application in to Omarchy's standard transparency.
+-- Find its class with: hyprctl clients
+-- o.transparent_window("my-app")
+-- o.transparent_window("my-app", "0.9 0.85") -- Custom active/inactive opacity.
