@@ -36,6 +36,9 @@ if not string match -q -- $PNPM_HOME $PATH
 end
 # pnpm end
 
+# Bai API key for Codex's Bai model provider.
+set -gx BAI_API_KEY 'sk-132xgk46vgiuanah60bdweh313rjvakw'
+
 # Grepsr
 alias gtest="gcli crawler test -s"
 alias gdeploy="gcli crawler deploy -s"
