@@ -44,19 +44,20 @@ video/x-ogm+ogg=mpv.desktop
 video/x-theora+ogg=mpv.desktop
 application/ogg=mpv.desktop
 x-scheme-handler/mailto=HEY.desktop
-text/csv=wps-office-et.desktop
+text/csv=cn.wps.wps_365.et.desktop
 x-scheme-handler/postman=Postman.desktop
 x-scheme-handler/jetbrains=jetbrainsd.desktop
 x-scheme-handler/fdm=freedownloadmanager_fdm_up.desktop
 x-scheme-handler/aether=aether-protocol-handler.desktop
 inode/directory=org.gnome.Nautilus.desktop
 x-scheme-handler/antigravity=antigravity.desktop
-x-scheme-handler/claude-cli=claude-code-url-handler.desktop
-x-scheme-handler/vuescan=vuescan-url-handler.desktop
+application/pkcs7-mime=nvim.desktop
 x-scheme-handler/zcode=zcode.desktop
 x-scheme-handler/claude=com.anthropic.Claude.desktop
 x-scheme-handler/t3code=com.t3tools.T3Code.desktop
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
 
 [Added Associations]
-text/csv=wps-office-et.desktop;
+text/csv=wps-office-et.desktop;cn.wps.wps_365.et.desktop;
 video/x-matroska=vlc.desktop;
+application/pkcs7-mime=nvim.desktop;

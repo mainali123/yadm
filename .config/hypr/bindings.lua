@@ -36,3 +36,6 @@ for i = 1, 10 do
   o.rebind("SUPER + SHIFT + " .. key, "Move window to workspace " .. ws, hl.dsp.window.move({ workspace = ws }))
   o.rebind("SUPER + SHIFT + ALT + " .. key, "Move window silently to workspace " .. ws, hl.dsp.window.move({ workspace = ws, follow = false }))
 end
+
+-- Windows-style display picker (replaces default Super+P "Pseudo window")
+o.rebind("SUPER + P", "Project display (extend / mirror)", "omarchy-menu summon project")

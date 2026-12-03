@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "glassy",
+    "background": "none",
     "layout": {
       "center": [
         {
@@ -23,10 +23,7 @@
               "zone": "Asia/Kathmandu"
             },
             {
-              "lat": -37.814,
-              "lon": 144.96332,
               "name": "Melbourne",
-              "region": "Victoria, AU",
               "zone": "Australia/Melbourne"
             }
           ],
