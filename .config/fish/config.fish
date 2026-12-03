@@ -1,4 +1,10 @@
-set -gx fish_user_paths ~/.local/scripts ~/.local/bin ~/go/bin ~/.cargo/bin /opt/flutter/bin ~/.pub-cache/bin $fish_user_paths /opt/homebrew/bin ~/snap/bin /usr/local/go/bin/bin/
+set -gx fish_user_paths ~/.local/scripts ~/.local/bin ~/go/bin ~/.cargo/bin ~/development/flutter/bin /opt/flutter/bin ~/.pub-cache/bin $fish_user_paths /opt/homebrew/bin ~/snap/bin /usr/local/go/bin/bin/
+
+# Android & Flutter SDK
+set -gx ANDROID_HOME $HOME/Android/Sdk
+set -gx ANDROID_SDK_ROOT $HOME/Android/Sdk
+set -gx JAVA_HOME /usr/lib/jvm/java-17-openjdk
+fish_add_path $HOME/development/flutter/bin $ANDROID_HOME/cmdline-tools/latest/bin $ANDROID_HOME/platform-tools
 
 set -u fish_color_command blue
 set -u fish_color_command_current cyan
@@ -15,6 +21,9 @@ if status is-interactive
     and not set -q TMUX
     exec tmux new-session -A -s main
 end
+
+# NVIM
+set -gx EDITOR nvim
 
 # ---- pyenv ----
 set -Ux PYENV_ROOT $HOME/.pyenv
@@ -42,3 +51,9 @@ set -gx BAI_API_KEY 'sk-132xgk46vgiuanah60bdweh313rjvakw'
 # Grepsr
 alias gtest="gcli crawler test -s"
 alias gdeploy="gcli crawler deploy -s"
+
+# kimi-code
+fish_add_path -g "/home/diwash/.kimi-code/bin"
+
+# Alt-e: edit current command line in nvim
+bind \ee edit_command_buffer
