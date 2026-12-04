@@ -315,9 +315,10 @@ Combine an action (`v` select, `d` delete, `c` change, `y` copy) with `a` (aroun
 | ⭐ `Enter` | Accept the selected completion |
 | `Ctrl+Space` | Open the completion menu |
 | `Ctrl+e` | Close the completion menu |
-| ⭐ `Ctrl+l` | Accept the whole AI suggestion (grey ghost text, Supermaven) *(custom)* |
-| `Ctrl+j` | Accept only the next word of the AI suggestion *(custom)* |
-| `Ctrl+]` | Dismiss the AI suggestion *(custom)* |
+| ⭐ `Ctrl+l` | Accept the AI suggestion (grey ghost text, GitHub Copilot) *(custom)* |
+| `Alt+]` / `Alt+[` | Next / previous Copilot suggestion |
+
+AI = GitHub Copilot via Neovim's native inline completion (`ai.copilot-native` extra). First time: run `:LspCopilotSignIn`.
 
 </details>
 

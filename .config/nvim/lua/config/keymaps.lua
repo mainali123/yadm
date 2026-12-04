@@ -24,3 +24,11 @@ vim.keymap.set("i", "<C-r>", "<C-o><C-r>", opts)
 for _, ch in ipairs({ ",", ".", ";", "!", "?" }) do
   vim.keymap.set("i", ch, ch .. "<C-g>u", opts)
 end
+
+-- AI inline completion (GitHub Copilot, native LSP; see ai.copilot-native extra in config/lazy.lua)
+-- Ctrl+L accepts the grey ghost-text suggestion; falls through if there is none.
+vim.keymap.set("i", "<C-l>", function()
+  if not vim.lsp.inline_completion.get() then
+    return "<C-l>"
+  end
+end, { expr = true, silent = true, desc = "Accept Copilot Suggestion" })
