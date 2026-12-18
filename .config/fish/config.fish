@@ -57,3 +57,11 @@ fish_add_path -g "/home/diwash/.kimi-code/bin"
 
 # Alt-e: edit current command line in nvim
 bind \ee edit_command_buffer
+
+# opencode
+fish_add_path /home/diwash/.opencode/bin
+
+
+# QODER_DISPATCHER_PATH v1
+fish_add_path -p -m $HOME/.qoder/entry
+# END QODER_DISPATCHER_PATH v1
