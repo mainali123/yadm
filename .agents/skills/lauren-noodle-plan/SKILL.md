@@ -1,5 +1,5 @@
 ---
-name: noodle-plan
+name: lauren-noodle-plan
 description: "Systematic planning for medium-to-large tasks. Gathers context, identifies domain skills, writes phased plans to brain/plans/. Does NOT implement. Use for new features, multi-file refactors, or architectural changes — not small fixes. Triggers: \"plan this\", \"break this down\"."
 disable-model-invocation: true
 ---

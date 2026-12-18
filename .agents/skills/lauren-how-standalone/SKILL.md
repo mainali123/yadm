@@ -1,5 +1,5 @@
 ---
-name: how-standalone
+name: lauren-how-standalone
 description: "Explain how something works in this codebase by exploring code and producing a clear architectural explanation. Optionally critique the architecture for issues."
 disable-model-invocation: true
 ---
